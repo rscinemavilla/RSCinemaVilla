@@ -3,11 +3,12 @@
     "1.png",
     "10.png",
     "11.png",
-    "12.png"
+    "12.png",
+    "13.png"
   ],
   "last_posted": {
-    "photo": "12.png",
-    "date": "2026-12-05T12:19:44.600259+00:00",
+    "photo": "13.png",
+    "date": "2026-12-06T12:17:28.005743+00:00",
     "results": {
       "facebook": "skipped",
       "instagram": "skipped",
@@ -2165,6 +2166,17 @@
     {
       "photo": "12.png",
       "date": "2026-12-05T12:19:44.600259+00:00",
+      "results": {
+        "facebook": "skipped",
+        "instagram": "skipped",
+        "twitter": "skipped",
+        "linkedin": "skipped",
+        "youtube": "skipped"
+      }
+    },
+    {
+      "photo": "13.png",
+      "date": "2026-12-06T12:17:28.005743+00:00",
       "results": {
         "facebook": "skipped",
         "instagram": "skipped",
